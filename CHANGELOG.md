@@ -1,5 +1,11 @@
 # @read-frog/extension
 
+## 1.60.2
+
+### Patch Changes
+
+- [#2529](https://github.com/mengxi-ream/read-frog/pull/2529) [`75303d0`](https://github.com/mengxi-ream/read-frog/commit/75303d043e6309bb9b0ee6029c39778b7070f14a) Thanks [@ananaBMaster](https://github.com/ananaBMaster)! - fix(selection): always show copy and speak for the selected text instead of hiding them behind the expand toggle
+
 ## 1.60.1
 
 ### Patch Changes
